@@ -26,6 +26,7 @@ RF descreve o que o sistema faz. RNF indica uma qualidade ou restrição. RN é 
 
 
 Resultado esperado: Assim que o primeiro registra a solicitação, o horário das 10h00 deixa de aparecer como disponível (ou exibe aviso de indisponibilidade), bloqueando o segundo agendamento. |
+
 | RN02 | Restrição de gestão e cancelamento: Apenas o Atendente 01 pode confirmar ou reagendar horários; o Cliente só pode cancelar um agendamento se o status ainda estiver como Pendente. | Violação: O cliente tenta alterar o status de um horário já Confirmado diretamente pela tela do cliente.
 
 
